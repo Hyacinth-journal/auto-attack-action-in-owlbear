@@ -1,0 +1,8 @@
+{
+  "name": "枭熊攻击",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "从角色棋子发起攻击，由主持人核对并更新 Full Suite 血条。",
+  "icon": "/auto-attack-pages/attack.svg",
+  "background_url": "/auto-attack-pages/index.html"
+}
