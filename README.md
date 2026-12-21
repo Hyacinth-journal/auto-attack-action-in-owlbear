@@ -4,26 +4,22 @@
 
 # Auto_Attack_Action (AAA)
 
-一款旨在实现枭熊（Owlbear Rodeo）战斗自动化的插件。玩家在地图上选中攻击者与目标并填写一次基础伤害，DM可以在同一面板里逐个核对抗性与临时生命，批准后由插件自动更新血条。
+AAA是一款旨在实现枭熊（Owlbear Rodeo）战斗自动化的插件。玩家在地图上选中攻击者与目标并填写一次基础伤害，DM可以在同一面板里逐个核对抗性与临时生命，批准后由插件自动更新血条。
 目前仅支持Full Suite插件（https://github.com/FullPeople/obr-suite）中的血量模块，供亲友团使用，暂时未适配其他血量插件。
 
 ## 安装与部署
 
 不需要下载任何文件，直接引用本仓库的 `manifest.json` 链接即可：
 
-1. **先装前置血条插件 Full Suite**
-   - 打开 Owlbear Rodeo，进入 **Extensions（扩展）** 页面，点击 **Add Custom Extension（添加自定义扩展）**。
-   - 粘贴 Full Suite 稳定版清单链接并添加：
-     ```text
-     https://obr.dnd.center/suite/manifest.json
-     ```
-2. **再添加「枭熊攻击」**
+1. **先安装血量插件，目前仅支持Full Suite**
+
+2. **再添加「AAA」插件**
    - 同样在 **Extensions → Add Custom Extension** 中，粘贴下面的清单链接并添加：
      ```text
      https://hyacinth-journal.github.io/auto-attack-action-in-owlbear/manifest.json
      ```
 3. **在房间里同时启用**
-   - 打开目标跑团房间（或进入该房间的扩展设置），勾选启用 **Full Suite** 和 **枭熊攻击**。
+   - 打开目标跑团房间（或进入该房间的扩展设置），勾选启用 **Full Suite** 和 **AAA**。
    - 保持至少一名 DM 在线，并确认目标角色棋子已开启 Full Suite 血条。
 
 ## 操作指南
