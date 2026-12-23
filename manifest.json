@@ -1,6 +1,6 @@
 {
   "name": "AAA",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "manifest_version": 1,
   "description": "从角色棋子发起攻击，由主持人核对并更新 Full Suite 血条。",
   "icon": "/auto-attack-action-in-owlbear/project.svg",
