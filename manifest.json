@@ -1,8 +1,8 @@
 {
   "name": "AAA",
-  "version": "1.6.1",
+  "version": "2.0.0",
   "manifest_version": 1,
-  "description": "从角色棋子发起攻击或回复，按目标结算生命值与临时生命，更新 Full Suite 血条。",
+  "description": "从角色棋子发起攻击、回复或管理中文状态标记，支持 Full Suite 血条与逐目标审核。",
   "icon": "/auto-attack-action-in-owlbear/project.svg",
   "background_url": "/auto-attack-action-in-owlbear/index.html"
 }
