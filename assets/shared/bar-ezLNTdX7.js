@@ -1,1 +1,0 @@
-import"./modulepreload-polyfill-BonPLR5H.js";import{t as e}from"./options-CFrU4csR.js";var t=new URLSearchParams(location.hash.slice(1).split(`?`)[0]),n=t.get(`actions`);n&&e(document.querySelector(`main`),n,t.get(`action`)===`recovery`);
