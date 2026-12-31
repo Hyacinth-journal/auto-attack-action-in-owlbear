@@ -1,6 +1,6 @@
 {
   "name": "AAA",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "manifest_version": 1,
   "description": "从角色棋子发起攻击、回复或管理中文状态标记，支持 Full Suite 血条与逐目标审核。",
   "icon": "/auto-attack-action-in-owlbear/project.svg",
