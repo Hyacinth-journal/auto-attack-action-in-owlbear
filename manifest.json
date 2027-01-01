@@ -1,8 +1,15 @@
 {
   "name": "AAA",
-  "version": "2.0.5",
+  "version": "2.1.0",
   "manifest_version": 1,
-  "description": "从角色棋子发起攻击、回复或管理中文状态标记，支持 Full Suite 血条与逐目标审核。",
+  "description": "从棋子发起攻击或回复，管理中文状态标记。支持攻击检定、重击、群攻与逐击审核，联动 Full Suite 血条和骰子。",
   "icon": "/auto-attack-action-in-owlbear/project.svg",
+  "action": {
+    "title": "AAA · 攻击设置",
+    "icon": "/auto-attack-action-in-owlbear/attack.svg",
+    "popover": "/auto-attack-action-in-owlbear/settings.html",
+    "width": 420,
+    "height": 680
+  },
   "background_url": "/auto-attack-action-in-owlbear/index.html"
 }

@@ -1,4 +1,4 @@
-var e;function t(t){e??=new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+var e;function t(t,n){e??=new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
 <defs>
   <g id="blinded" color="#8faec7"><path d="M3 3l18 18M9.8 5.4Q17 3.8 22 12l-2.8 3.5M5.3 6.9 2 12Q9 22 17.6 17.7"/><path d="M9.4 9.6a3.6 3.6 0 0 0 5 5M13 8.4q2.4.6 2.7 3"/></g>
   <g id="grappled" color="#ffac67"><path d="M6.5 14.2V4h5.2v5.8L6.5 14.2Z" fill="currentColor" fill-opacity=".26" stroke="none"/><path d="M14.5 12.9l1.7.8c1.1.5 1.8 1.4 1.8 2.6V19.5H8.8l5.7-6.6Z" fill="currentColor" fill-opacity=".26" stroke="none"/><path d="M6.5 14.2V4h5.2v5.8M6.5 8h5M14.5 12.9l1.7.8c1.1.5 1.8 1.4 1.8 2.6V19.5H8.8"/><path d="M20 4 4 20"/></g>
@@ -21,4 +21,4 @@ var e;function t(t){e??=new DOMParser().parseFromString(`<svg xmlns="http://www.
   <g id="house" color="#dec082"><path d="M3 3h9l10 10-9 9L3 12Z"/><circle cx="8" cy="8" r="1.5"/></g>
 </defs>
 </svg>
-`,`image/svg+xml`);let n=e.getElementById(t)??e.getElementById(`house`),r=n.getAttribute(`color`),i=document.createElementNS(`http://www.w3.org/2000/svg`,`svg`);for(let[e,t]of Object.entries({viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,"stroke-width":`2`,"stroke-linejoin":`round`,"stroke-linecap":`round`,"aria-hidden":`true`}))i.setAttribute(e,t);return i.append(...Array.from(n.children,e=>document.importNode(e,!0))),i.style.color=r,{svg:i,tone:r}}export{t};
+`,`image/svg+xml`);let r=e.getElementById(t)??e.getElementById(`house`),i=(e.getElementById(function(e,t){return e===`exhaustion`&&t&&t>=6?`bloodied`:e}(t,n))??r).getAttribute(`color`),a=document.createElementNS(`http://www.w3.org/2000/svg`,`svg`);for(let[e,t]of Object.entries({viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,"stroke-width":`2`,"stroke-linejoin":`round`,"stroke-linecap":`round`,"aria-hidden":`true`}))a.setAttribute(e,t);return a.append(...Array.from(r.children,e=>document.importNode(e,!0))),a.style.color=i,{svg:a,tone:i}}export{t};
