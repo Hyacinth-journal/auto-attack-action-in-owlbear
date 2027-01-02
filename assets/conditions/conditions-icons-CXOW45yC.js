@@ -1,4 +1,4 @@
-import{P as e}from"./conditions-model-DnPxk_rT.js";var t=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+import{R as e}from"./conditions-model-D7zbXTIJ.js";var t=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
 <defs>
   <g id="blinded" color="#8faec7"><path d="M3 3l18 18M9.8 5.4Q17 3.8 22 12l-2.8 3.5M5.3 6.9 2 12Q9 22 17.6 17.7"/><path d="M9.4 9.6a3.6 3.6 0 0 0 5 5M13 8.4q2.4.6 2.7 3"/></g>
   <g id="grappled" color="#ffac67"><path d="M6.5 14.2V4h5.2v5.8L6.5 14.2Z" fill="currentColor" fill-opacity=".26" stroke="none"/><path d="M14.5 12.9l1.7.8c1.1.5 1.8 1.4 1.8 2.6V19.5H8.8l5.7-6.6Z" fill="currentColor" fill-opacity=".26" stroke="none"/><path d="M6.5 14.2V4h5.2v5.8M6.5 8h5M14.5 12.9l1.7.8c1.1.5 1.8 1.4 1.8 2.6V19.5H8.8"/><path d="M20 4 4 20"/></g>
