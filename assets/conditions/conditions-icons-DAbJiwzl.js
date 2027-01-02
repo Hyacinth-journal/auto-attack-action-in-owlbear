@@ -1,4 +1,4 @@
-var e;function t(t,n){e??=new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+import{P as e}from"./conditions-model-DnPxk_rT.js";var t=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
 <defs>
   <g id="blinded" color="#8faec7"><path d="M3 3l18 18M9.8 5.4Q17 3.8 22 12l-2.8 3.5M5.3 6.9 2 12Q9 22 17.6 17.7"/><path d="M9.4 9.6a3.6 3.6 0 0 0 5 5M13 8.4q2.4.6 2.7 3"/></g>
   <g id="grappled" color="#ffac67"><path d="M6.5 14.2V4h5.2v5.8L6.5 14.2Z" fill="currentColor" fill-opacity=".26" stroke="none"/><path d="M14.5 12.9l1.7.8c1.1.5 1.8 1.4 1.8 2.6V19.5H8.8l5.7-6.6Z" fill="currentColor" fill-opacity=".26" stroke="none"/><path d="M6.5 14.2V4h5.2v5.8M6.5 8h5M14.5 12.9l1.7.8c1.1.5 1.8 1.4 1.8 2.6V19.5H8.8"/><path d="M20 4 4 20"/></g>
@@ -21,4 +21,22 @@ var e;function t(t,n){e??=new DOMParser().parseFromString(`<svg xmlns="http://ww
   <g id="house" color="#dec082"><path d="M3 3h9l10 10-9 9L3 12Z"/><circle cx="8" cy="8" r="1.5"/></g>
 </defs>
 </svg>
-`,`image/svg+xml`);let r=e.getElementById(t)??e.getElementById(`house`),i=(e.getElementById(function(e,t){return e===`exhaustion`&&t&&t>=6?`bloodied`:e}(t,n))??r).getAttribute(`color`),a=document.createElementNS(`http://www.w3.org/2000/svg`,`svg`);for(let[e,t]of Object.entries({viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,"stroke-width":`2`,"stroke-linejoin":`round`,"stroke-linecap":`round`,"aria-hidden":`true`}))a.setAttribute(e,t);return a.append(...Array.from(r.children,e=>document.importNode(e,!0))),a.style.color=i,{svg:a,tone:i}}export{t};
+`,n=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" color="#ff6b57">\r
+  <path d="M7.65 6.47L13.96 9.01L14.9 15.75L9.55 19.93L3.24 17.39L2.3 10.65Z" fill="currentColor" fill-opacity=".16" stroke="none"/>\r
+  <path d="M5.59 11.84L11.11 11.06L9.07 16.57Z" fill="currentColor" fill-opacity=".2" stroke="none"/>\r
+  <path d="M7.65 6.47L5.59 11.84L11.11 11.06ZM2.3 10.65L5.59 11.84L3.24 17.39M13.96 9.01L11.11 11.06L14.9 15.75M5.59 11.84L9.07 16.57L11.11 11.06M3.24 17.39L14.9 15.75M9.07 16.57L9.55 19.93" stroke-width="1" opacity=".76"/>\r
+  <path d="M7.65 6.47L13.96 9.01L14.9 15.75L9.55 19.93L3.24 17.39L2.3 10.65Z" stroke-width="1.85"/>\r
+  <path d="M16.2 7.4 19.1 4.2l2.9 3.2" stroke-width="2.1"/>\r
+  <path d="M16.6 12.2 19.1 9.5l2.5 2.7" stroke-width="1.9" opacity=".68"/>\r
+  <path d="M19.1 4.8v12.4" stroke-width="1.6" opacity=".45"/>\r
+</svg>\r
+`,r=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" color="#58d19c">\r
+  <path d="M9.55 4.07L14.9 8.25L13.96 14.99L7.65 17.53L2.3 13.35L3.24 6.61Z" fill="currentColor" fill-opacity=".16" stroke="none"/>\r
+  <path d="M6.09 8.66L11.61 9.44L8.13 14.17Z" fill="currentColor" fill-opacity=".2" stroke="none"/>\r
+  <path d="M9.55 4.07L6.09 8.66L11.61 9.44ZM3.24 6.61L6.09 8.66L2.3 13.35M14.9 8.25L11.61 9.44L13.96 14.99M6.09 8.66L8.13 14.17L11.61 9.44M2.3 13.35L13.96 14.99M8.13 14.17L7.65 17.53" stroke-width="1" opacity=".76"/>\r
+  <path d="M9.55 4.07L14.9 8.25L13.96 14.99L7.65 17.53L2.3 13.35L3.24 6.61Z" stroke-width="1.85"/>\r
+  <path d="M16.2 16.6 19.1 19.8l2.9-3.2" stroke-width="2.1"/>\r
+  <path d="M16.6 11.8 19.1 14.5l2.5-2.7" stroke-width="1.9" opacity=".68"/>\r
+  <path d="M19.1 6.8v12.4" stroke-width="1.6" opacity=".45"/>\r
+</svg>\r
+`,i,a=new Map;function o(e){let t=a.get(e);t||(t=new DOMParser().parseFromString(e===`advantage`?n:r,`image/svg+xml`).documentElement,a.set(e,t));let i=document.importNode(t,!0),o=e===`advantage`?`#ff6b57`:`#58d19c`;return i.setAttribute(`aria-hidden`,`true`),i.style.color=o,{svg:i,tone:o}}function s(n,r){let a=e(n);if(a===`advantage`||a===`disadvantage`)return o(a);i??=new DOMParser().parseFromString(t,`image/svg+xml`);let s=i.getElementById(n)??i.getElementById(`house`),c=(i.getElementById(function(e,t){return e===`exhaustion`&&t&&t>=6?`bloodied`:e}(n,r))??s).getAttribute(`color`),l=document.createElementNS(`http://www.w3.org/2000/svg`,`svg`);for(let[e,t]of Object.entries({viewBox:`0 0 24 24`,fill:`none`,stroke:`currentColor`,"stroke-width":`2`,"stroke-linejoin":`round`,"stroke-linecap":`round`,"aria-hidden":`true`}))l.setAttribute(e,t);return l.append(...Array.from(s.children,e=>document.importNode(e,!0))),l.style.color=c,{svg:l,tone:c}}export{s as t};

@@ -1,8 +1,8 @@
 {
   "name": "AAA",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "manifest_version": 1,
-  "description": "从棋子发起攻击或回复，管理中文状态标记。支持攻击检定、重击、群攻与逐击审核，联动 Full Suite 血条和骰子。",
+  "description": "从棋子发起攻击或回复，管理中文状态标记与规则自动化。支持攻击检定、测距、直接重击、桌上豁免、Smoke 目盲视野联动，衔接 Full Suite 血条与骰子。",
   "icon": "/auto-attack-action-in-owlbear/project.svg",
   "action": {
     "title": "AAA · 攻击设置",
